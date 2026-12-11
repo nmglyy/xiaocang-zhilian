@@ -1,0 +1,35 @@
+﻿# Python
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/venv/
+**/.pytest_cache/
+**/.mypy_cache/
+
+# Node
+**/node_modules/
+**/.pnpm-store/
+**/dist/
+**/.turbo/
+**/.vite/
+**/.output/
+**/.nuxt/
+**/*.tsbuildinfo
+
+# Env & secrets
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+!**/.env.development.example
+!**/.env.production.example
+!**/.env.test.example
+!**/.env.analyze
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+dump.rdb

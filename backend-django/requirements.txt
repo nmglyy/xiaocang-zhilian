@@ -1,0 +1,40 @@
+django-ninja==1.7.1
+Django==5.2.19
+django-cors-headers==4.7.0
+django-tenants==4.0.0
+python-dotenv==1.1.0
+uvicorn[standard]==0.38.0
+PyJWT==2.8.0
+orjson==3.10.1
+user-agents==2.2.0
+dashscope~=1.18.0
+requests~=2.32.5
+geoip2~=4.8.0
+psutil~=7.0.0
+openpyxl==3.0.10
+minio==7.2.20
+celery==5.4.0
+apscheduler==3.10.4
+django-redis==6.0.0
+# Django 5.2 / tenants 4.0 正式驱动；暂不开 OPTIONS.pool
+psycopg[binary]==3.2.13
+# mysqlclient==2.2.4
+python-alipay-sdk==3.3.0
+cryptography>=42.0.5,<45.0.0
+channels~=4.2.2
+channels-redis~=4.3.0
+redis~=6.2.0
+# 数据库监控依赖
+pymysql>=1.1.0
+pyodbc>=4.0.39
+gunicorn==23.0.0
+httpx==0.28.1
+pypdf==5.4.0
+# 可选：进程内 RapidOCR（体积较大）。生产更推荐 deploy/ocr HTTP 旁路。
+# rapidocr-onnxruntime==1.4.4
+# pymupdf==1.25.5
+# AI 业务助手（Agno 3）
+agno==3.0.9
+agnoctl==0.2.0
+huggingface-hub==1.31.0
+openai>=1.66.0

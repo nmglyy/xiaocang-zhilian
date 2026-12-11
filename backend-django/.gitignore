@@ -1,0 +1,11 @@
+
+venv
+.idea/
+static/
+.venv/
+logs/
+*/migrations/
+!core/migrations/
+core/migrations/*
+!core/migrations/*.py
+
